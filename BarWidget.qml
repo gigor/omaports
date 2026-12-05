@@ -126,7 +126,7 @@ BarWidget {
     }
   }
 
-  IpcHandler {
+  ShellIpc {
     target: "yuler.omaports"
 
     function open(): void { root.open() }
